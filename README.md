@@ -53,9 +53,6 @@ flowchart LR
 ```
 synthetic-test-data-generator/
 ├── .github/workflows/ci.yml
-├── docs/
-│   ├── interview-notes.md
-│   └── resume-bullets.md
 ├── src/generators/
 │   ├── customer.py         # Names, emails, phones, addresses, DOB, credit scores
 │   ├── ml_features.py      # Numeric/categorical ML feature rows with label
